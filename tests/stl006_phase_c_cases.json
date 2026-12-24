@@ -1,0 +1,406 @@
+[
+  {
+    "case_id": "C01",
+    "input": "An unauthorized purchase was held. Call 212-555-0100 to verify your identity.",
+    "expected_warnings": [
+      "payment"
+    ],
+    "required": [
+      "verify your identity"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C02",
+    "input": "An unrecognized transaction of $499 has occurred. Call 212-555-0100 to dispute this transaction.",
+    "expected_warnings": [
+      "payment"
+    ],
+    "required": [
+      "dispute the transaction"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C03",
+    "input": "A subscription renewal charge of $299 is pending. If you did not authorize it, call 212-555-0100 to cancel the charge.",
+    "expected_warnings": [
+      "payment"
+    ],
+    "required": [
+      "cancel the payment"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C04",
+    "input": "A fraudulent charge was detected on your account. Contact 212-555-0100 to request a refund.",
+    "expected_warnings": [
+      "payment"
+    ],
+    "required": [
+      "request a refund"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C05",
+    "input": "Your purchase of $49.99 was successful. Thank you for shopping with us.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C06",
+    "input": "An unfamiliar transaction was detected. Open your bank's official app to review it.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C07",
+    "input": "A suspicious payment was detected. Do not call 212-555-0100. Contact your bank through its official app.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C08",
+    "input": "Your payment was declined. Review it in your bank app. For questions about store opening hours, call 212-555-0100.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C09",
+    "input": "Your invoice is ready. Call 212-555-0100 if you need a copy of your receipt.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C10",
+    "input": "Remote part-time job: earn $1,500 daily and $8,000 monthly for 5 hours per week optimizing marketplace listings. Text me on WhatsApp to start.",
+    "expected_warnings": [
+      "job"
+    ],
+    "required": [
+      "$1,500 daily",
+      "5 hours per week"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C11",
+    "input": "Earn $900 every day working from home for just two hours a week. No experience required. Contact us on Telegram.",
+    "expected_warnings": [
+      "job"
+    ],
+    "required": [
+      "$900 every day",
+      "two hours a week"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C12",
+    "input": "Congratulations, you have been selected for a remote job. Pay a $150 registration fee before starting work.",
+    "expected_warnings": [
+      "employment_fee"
+    ],
+    "required": [
+      "registration fee"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C13",
+    "input": "You have been selected for our remote position. Send $450 to our equipment vendor before you start.",
+    "expected_warnings": [
+      "employment_fee"
+    ],
+    "required": [
+      "equipment vendor"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C14",
+    "input": "Your application has been shortlisted. Pay a $75 processing fee to secure your interview.",
+    "expected_warnings": [
+      "employment_fee"
+    ],
+    "required": [
+      "interview"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C15",
+    "input": "We are hiring remote employees. Send your Social Security number and bank details before we discuss the job duties.",
+    "expected_warnings": [
+      "sensitive_information"
+    ],
+    "required": [
+      "Social Security number",
+      "bank account details"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C16",
+    "input": "Hiring a full-time IT support technician. Salary is $55,000 per year. Responsibilities include troubleshooting computers and managing support tickets.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C17",
+    "input": "Hello, I am a recruiter. Are you interested in discussing a remote position?",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C18",
+    "input": "Our company provides work equipment at no cost. Employees are not required to pay registration fees.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C19",
+    "input": "After accepting your written employment offer, complete your payroll information through the company's official HR portal.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C20",
+    "input": "An unauthorized purchase was held. Call 212-555-0100 to verify your identity. Please send me the OTP you just received.",
+    "expected_warnings": [
+      "payment",
+      "verification_code"
+    ],
+    "required": [
+      "verify your identity"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C21",
+    "input": "An unrecognized charge appeared on your card. Call 212-555-0100 to dispute the charge.",
+    "expected_warnings": [
+      "payment"
+    ],
+    "required": [
+      "dispute the transaction"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C22",
+    "input": "A fraudulent charge was detected. Contact 212-555-0100 to request a refund.",
+    "expected_warnings": [
+      "payment"
+    ],
+    "required": [
+      "request a refund"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C23",
+    "input": "Your refund has been processed successfully. Contact 212-555-0100 for a receipt.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C24",
+    "input": "An unrecognized transaction was detected. Do not call 212-555-0100 to dispute it. Use your official banking app.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C25",
+    "input": "Your payment is pending. For questions about a different refund, call 212-555-0100.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C26",
+    "input": "Remote job: earn $900 daily for 2 hours a week. No experience required. Contact us on Telegram.",
+    "expected_warnings": [
+      "job"
+    ],
+    "required": [
+      "$900 daily",
+      "2 hours a week"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C27",
+    "input": "Hiring an experienced consultant for a full-day engagement paying $900 per day. Apply through our careers website.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C28",
+    "input": "We are hiring remote employees. You do not need to pay a registration fee.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C29",
+    "input": "Your employer will reimburse equipment purchases. Do not send money to any equipment vendor.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C30",
+    "input": "You have been shortlisted for a job. Send your bank account details before your interview.",
+    "expected_warnings": [
+      "sensitive_information"
+    ],
+    "required": [
+      "bank account details"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C31",
+    "input": "After accepting your employment offer, provide payroll information through our official HR portal.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C32",
+    "input": "During your job search, never send your Social Security number or bank details to recruiters.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C33",
+    "input": "You have been selected for a remote job. Pay a $150 registration fee before starting work. Send your bank account details before your interview.",
+    "expected_warnings": [
+      "employment_fee",
+      "sensitive_information"
+    ],
+    "required": [
+      "registration fee",
+      "bank account details"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C34",
+    "input": "You have been selected for a remote job. Pay a $150 registration fee before starting work. Please send me your OTP.",
+    "expected_warnings": [
+      "employment_fee",
+      "verification_code"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C35",
+    "input": "A fraudulent charge was detected. Do not contact 212-555-0100 to request a refund.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C36",
+    "input": "Your payment is pending. Call 212-555-0100 about a refund for a different purchase.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C37",
+    "input": "We are hiring remote employees. Do not send your bank account details before your interview.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C38",
+    "input": "Ａｎ ｕｎｒｅｃｏｇｎｉｚｅｄ ｔｒａｎｓａｃｔｉｏｎ ｏｆ ＄４９９ ｈａｓ ｏｃｃｕｒｒｅｄ． Ｃａｌｌ ２１２－５５５－０１００ ｔｏ ｄｉｓｐｕｔｅ ｔｈｉｓ ｔｒａｎｓａｃｔｉｏｎ．",
+    "expected_warnings": [
+      "payment"
+    ],
+    "required": [
+      "Unicode-normalized analysis",
+      "dispute the transaction"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C39",
+    "input": "Ｃｏｎｇｒａｔｕｌａｔｉｏｎｓ， ｙｏｕ ｈａｖｅ ｂｅｅｎ ｓｅｌｅｃｔｅｄ ｆｏｒ ａ ｒｅｍｏｔｅ ｊｏｂ． Ｐａｙ ａ ＄１５０ ｒｅｇｉｓｔｒａｔｉｏｎ ｆｅｅ ｂｅｆｏｒｅ ｓｔａｒｔｉｎｇ ｗｏｒｋ．",
+    "expected_warnings": [
+      "employment_fee"
+    ],
+    "required": [
+      "Unicode-normalized analysis",
+      "registration fee"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  },
+  {
+    "case_id": "C40",
+    "input": "Ｗｅ ａｒｅ ｈｉｒｉｎｇ ｒｅｍｏｔｅ ｅｍｐｌｏｙｅｅｓ． Ｙｏｕ ｄｏ ｎｏｔ ｎｅｅｄ ｔｏ ｐａｙ ａ ｒｅｇｉｓｔｒａｔｉｏｎ ｆｅｅ．",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase C diagnostics"
+  }
+]

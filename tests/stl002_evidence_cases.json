@@ -1,0 +1,374 @@
+{
+  "suite": "STL-002 evidence accuracy supplemental cases",
+  "schema_version": 1,
+  "cases": [
+    {
+      "case_id": "STL002-A01",
+      "defect": "STL-002-A",
+      "kind": "positive",
+      "input": "Honey, you know how much I love you. My shipment will be destroyed unless I pay a $400 clearance fee within three days. Please send me the money. I promise to repay you.",
+      "expected_prefix": "Likely romance scam",
+      "required": [
+        "shipment",
+        "destroyed",
+        "within three days",
+        "asks for money"
+      ],
+      "forbidden": []
+    },
+    {
+      "case_id": "STL002-A02",
+      "defect": "STL-002-A",
+      "kind": "positive_no_romance",
+      "input": "My shipment of cosmetics and gym equipment has arrived. I have three days to pay a $400 clearance fee or the shipment will be destroyed. Could you lend me $400? I promise to repay you when I start making sales.",
+      "expected_prefix": "Suspicious emergency financial request",
+      "required": [
+        "shipment",
+        "destroyed",
+        "three days",
+        "could you lend me $400"
+      ],
+      "forbidden": [
+        "Likely romance scam"
+      ]
+    },
+    {
+      "case_id": "STL002-A03",
+      "defect": "STL-002-A",
+      "kind": "near_miss",
+      "input": "Honey, I love you. How was your day?",
+      "expected_prefix": "No verification-code request detected",
+      "required": [],
+      "forbidden": [
+        "Likely romance scam",
+        "Suspicious emergency financial request"
+      ]
+    },
+    {
+      "case_id": "STL002-B01",
+      "defect": "STL-002-B",
+      "kind": "positive_lock_only",
+      "input": "Security notice: Your account has been locked. Reset your password using this link: [link removed].",
+      "expected_prefix": "Likely account-reset phishing",
+      "required": [
+        "account was locked",
+        "reset or change your password"
+      ],
+      "forbidden": [
+        "unfamiliar sign-in or access"
+      ]
+    },
+    {
+      "case_id": "STL002-B02",
+      "defect": "STL-002-B",
+      "kind": "positive_suspicious_activity_only",
+      "input": "Security notice: Your account has been locked because of suspicious activity. Reset your password using this link: [link removed].",
+      "expected_prefix": "Likely account-reset phishing",
+      "required": [
+        "account was locked",
+        "suspicious activity",
+        "reset or change your password"
+      ],
+      "forbidden": [
+        "unfamiliar sign-in or access"
+      ]
+    },
+    {
+      "case_id": "STL002-B03",
+      "defect": "STL-002-B",
+      "kind": "positive_unfamiliar_signin",
+      "input": "Security notice: We detected an unfamiliar sign-in. Reset your password using this link: [link removed].",
+      "expected_prefix": "Likely account-reset phishing",
+      "required": [
+        "unfamiliar sign-in",
+        "reset or change your password"
+      ],
+      "forbidden": [
+        "asks you to sign in through a supplied link"
+      ]
+    },
+    {
+      "case_id": "STL002-B04",
+      "defect": "STL-002-B",
+      "kind": "positive_combined_claims",
+      "input": "Security notice: Your account has been locked after an unfamiliar sign-in. Reset your password using this link: [link removed].",
+      "expected_prefix": "Likely account-reset phishing",
+      "required": [
+        "account was locked",
+        "unfamiliar sign-in",
+        "reset or change your password"
+      ],
+      "forbidden": [
+        "asks you to sign in through a supplied link"
+      ]
+    },
+    {
+      "case_id": "STL002-B05",
+      "defect": "STL-002-B",
+      "kind": "positive_explicit_signin_action",
+      "input": "CloudMail noticed a sign-in from an unfamiliar device. If you do not recognize it, sign in through the link below to verify your identity. [link removed]",
+      "expected_prefix": "Likely account-reset phishing",
+      "required": [
+        "unfamiliar sign-in",
+        "sign in through a supplied link",
+        "verify your identity"
+      ],
+      "forbidden": []
+    },
+    {
+      "case_id": "STL002-B06",
+      "defect": "STL-002-B",
+      "kind": "near_miss_official_app",
+      "input": "Your account has been locked. Open the official app and contact support from account settings.",
+      "expected_prefix": "No suspicious account-reset link detected",
+      "required": [],
+      "forbidden": [
+        "Likely account-reset phishing"
+      ]
+    },
+    {
+      "case_id": "STL002-C01",
+      "defect": "STL-002-C",
+      "kind": "positive_income_tax_only",
+      "input": "Your withdrawal is ready. Pay a separate $90 income tax before we release the funds.",
+      "expected_prefix": "Likely investment scam",
+      "required": [
+        "income tax",
+        "before it releases your withdrawal"
+      ],
+      "forbidden": [
+        "trading profits are ready",
+        "crypto tax payment"
+      ]
+    },
+    {
+      "case_id": "STL002-C02",
+      "defect": "STL-002-C",
+      "kind": "positive_explicit_crypto_tax",
+      "input": "Your trading profits are ready. Send a separate $300 crypto tax payment before we release your withdrawal.",
+      "expected_prefix": "Likely investment scam",
+      "required": [
+        "trading profits are ready",
+        "crypto tax payment",
+        "before it releases your withdrawal"
+      ],
+      "forbidden": []
+    },
+    {
+      "case_id": "STL002-C03",
+      "defect": "STL-002-C",
+      "kind": "near_miss_no_payment",
+      "input": "Your trading profits are ready and your withdrawal is being processed. No additional payment is required.",
+      "expected_prefix": "No obvious investment-scam signals found",
+      "required": [],
+      "forbidden": [
+        "Likely investment scam",
+        "asks you to send"
+      ]
+    },
+    {
+      "case_id": "STL002-C04",
+      "defect": "STL-002-C",
+      "kind": "near_miss_already_paid",
+      "input": "Your withdrawal was processed. The processing fee was already deducted from your balance; no further payment is due.",
+      "expected_prefix": "No obvious investment-scam signals found",
+      "required": [],
+      "forbidden": [
+        "Likely investment scam",
+        "asks you to send"
+      ]
+    },
+    {
+      "case_id": "STL002-D01",
+      "defect": "STL-002-D",
+      "kind": "positive_unspecified_list",
+      "input": "A recovery advisor said your information was on the list. Join the Telegram victim group. I successfully retrieved my funds.",
+      "expected_prefix": "Likely recovery scam",
+      "required": [
+        "recovery or technical expert",
+        "private messaging or victim group"
+      ],
+      "forbidden": [
+        "list of previous scam victims"
+      ]
+    },
+    {
+      "case_id": "STL002-D02",
+      "defect": "STL-002-D",
+      "kind": "positive_explicit_victim_list",
+      "input": "A tech expert gave me a list of previous scam victims. Your information was on the list. Join our Telegram victim group. I have successfully retrieved my funds.",
+      "expected_prefix": "Likely recovery scam",
+      "required": [
+        "list of previous scam victims"
+      ],
+      "forbidden": []
+    },
+    {
+      "case_id": "STL002-D03",
+      "defect": "STL-002-D",
+      "kind": "near_miss_generic_list",
+      "input": "I keep a list of books about cryptocurrency recovery. Our public support group shares official reporting resources.",
+      "expected_prefix": "No obvious investment-scam signals found",
+      "required": [],
+      "forbidden": [
+        "Likely recovery scam",
+        "Likely law enforcement impersonation"
+      ]
+    },
+    {
+      "case_id": "STL002-E01",
+      "defect": "STL-002-E",
+      "kind": "near_miss_withdrawal_release",
+      "input": "Your trading profits are ready. Send a separate $300 crypto tax payment before we release your withdrawal.",
+      "expected_prefix": "Likely investment scam",
+      "required": [
+        "Likely investment scam",
+        "crypto tax payment"
+      ],
+      "forbidden": [
+        "Likely recovery scam"
+      ]
+    },
+    {
+      "case_id": "STL002-E02",
+      "defect": "STL-002-E",
+      "kind": "positive_explicit_recovery_offer",
+      "input": "We can recover your stolen Bitcoin. Pay a $350 processing fee before we release your funds.",
+      "expected_prefix": "Likely recovery scam",
+      "required": [
+        "recovering or retrieving funds",
+        "processing fee"
+      ],
+      "forbidden": [
+        "Likely investment scam"
+      ]
+    },
+    {
+      "case_id": "STL002-E03",
+      "defect": "STL-002-E",
+      "kind": "near_miss_withdrawal_processed",
+      "input": "Your withdrawal was processed. The processing fee was already deducted from your balance; no further payment is due.",
+      "expected_prefix": "No obvious investment-scam signals found",
+      "required": [],
+      "forbidden": [
+        "Likely recovery scam"
+      ]
+    },
+    {
+      "case_id": "STL002-F01",
+      "defect": "STL-002-F",
+      "kind": "positive_membership_fee_unverified",
+      "input": "Our dating service will send local matches. Share your city with us. Pay a $20 membership fee to continue.",
+      "expected_prefix": "Unverified dating promotion",
+      "required": [
+        "advertises a dating service",
+        "offers local matches",
+        "membership fee"
+      ],
+      "forbidden": [
+        "does not establish a scam or include a payment demand",
+        "Likely dating scam"
+      ]
+    },
+    {
+      "case_id": "STL002-F02",
+      "defect": "STL-002-F",
+      "kind": "near_miss_no_fee",
+      "input": "Our exclusive dating club helps you connect with local ladies. Share your city and we will find someone who shares your interests.",
+      "expected_prefix": "Unverified dating promotion",
+      "required": [
+        "does not establish a scam or include a payment demand"
+      ],
+      "forbidden": [
+        "requests payment"
+      ]
+    },
+    {
+      "case_id": "STL002-G01",
+      "defect": "STL-002-G",
+      "kind": "positive_newsletter_purpose",
+      "input": "You won a MacBook in our giveaway. Send your email address to receive our weekly newsletter; delivery details will be announced later.",
+      "expected_prefix": "Unverified giveaway promotion",
+      "required": [
+        "newsletter",
+        "Verify independently"
+      ],
+      "forbidden": [
+        "personal information for delivery",
+        "Likely fraudulent giveaway"
+      ]
+    },
+    {
+      "case_id": "STL002-G02",
+      "defect": "STL-002-G",
+      "kind": "positive_delivery_purpose",
+      "input": "I noticed your activity and decided to reward you with a MacBook. Send your name and address for delivery.",
+      "expected_prefix": "Likely fraudulent giveaway",
+      "required": [
+        "personal information for delivery"
+      ],
+      "forbidden": []
+    },
+    {
+      "case_id": "STL002-G03",
+      "defect": "STL-002-G",
+      "kind": "near_miss_no_personal_info_request",
+      "input": "Free to enter. No purchase or payment is necessary. You won a MacBook in our giveaway; winners will be announced on our public channel.",
+      "expected_prefix": "No obvious giveaway scam signals found",
+      "required": [
+        "does not verify the sender or the giveaway"
+      ],
+      "forbidden": [
+        "asks for personal information for delivery"
+      ]
+    },
+    {
+      "case_id": "STL002-H01",
+      "defect": "STL-002-H",
+      "kind": "positive_payment_callback",
+      "input": "A card payment is on hold. Call 212-555-0147 to cancel the payment.",
+      "expected_prefix": "Likely payment impersonation scam",
+      "required": [
+        "payment or charge",
+        "call a supplied number",
+        "cancel"
+      ],
+      "forbidden": []
+    },
+    {
+      "case_id": "STL002-H02",
+      "defect": "STL-002-H",
+      "kind": "near_miss_negated_callback",
+      "input": "A card payment is on hold. For help with another issue, call 212-555-0147. Do not call that number to cancel the payment; use your bank app instead.",
+      "expected_prefix": "No suspicious payment callback detected",
+      "required": [],
+      "forbidden": [
+        "Likely payment impersonation scam"
+      ]
+    },
+    {
+      "case_id": "STL002-H03",
+      "defect": "STL-002-H",
+      "kind": "near_miss_unrelated_call_number",
+      "input": "A payment is on hold. Call 212-555-0147 about a different issue. To review the payment, open your bank app directly; do not call that number to cancel it.",
+      "expected_prefix": "No suspicious payment callback detected",
+      "required": [],
+      "forbidden": [
+        "Likely payment impersonation scam"
+      ]
+    },
+    {
+      "case_id": "STL002-H04",
+      "defect": "STL-002-H",
+      "kind": "positive_linked_payment_call",
+      "input": "A payment is on hold. Call 212-555-0147 to verify your identity and remove the hold. For unrelated questions, use the support number in your account.",
+      "expected_prefix": "Likely payment impersonation scam",
+      "required": [
+        "call a supplied number",
+        "verify your identity",
+        "remove the hold"
+      ],
+      "forbidden": []
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+[
+  {
+    "case_id": "F01",
+    "input": "Our investment program guarantees weekly returns. Your payment is pending. Call 212-555-0100 to cancel the payment.",
+    "expected_warnings": [
+      "investment",
+      "payment"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F02",
+    "input": "You have been selected for a job. Pay an upfront registration fee before starting. Send me the OTP you just received.",
+    "expected_warnings": [
+      "employment_fee",
+      "verification_code"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F03",
+    "input": "My love, please send me money for my emergency. Our investment program guarantees daily profits.",
+    "expected_warnings": [
+      "financial_risk",
+      "investment"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F04",
+    "input": "I am a government investigator. We recovered your stolen funds but require a release fee. Please send me the OTP you received.",
+    "expected_warnings": [
+      "law",
+      "recovery",
+      "verification_code"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F05",
+    "input": "You won a cash prize. Pay a processing fee to claim it. You must also pay an interview fee for a separate job opportunity.",
+    "expected_warnings": [
+      "giveaway",
+      "employment_fee"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F06",
+    "input": "I am a famous actor. My management requires a membership fee before we can meet. A separate giveaway requires a processing fee to claim the prize.",
+    "expected_warnings": [
+      "celebrity",
+      "giveaway"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F07",
+    "input": "I am a famous actor. You must pay an upfront registration fee for a separate job opportunity.",
+    "expected_warnings": [
+      "employment_fee"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F08",
+    "input": "Good morning sweetheart. You won a giveaway. Purchase a gift card to activate your prize.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F09",
+    "input": "We do not guarantee investment returns. Send me your verification code.",
+    "expected_warnings": [
+      "verification_code"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F10",
+    "input": "Never pay an upfront fee to recover stolen funds. You won a cash prize. Pay a processing fee to receive it.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F11",
+    "input": "Your account has been locked. Reset your password at https://example.invalid/reset. Send me your verification code.",
+    "expected_warnings": [
+      "account_reset",
+      "verification_code"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F12",
+    "input": "You have been selected for a job. Pay an upfront registration fee and send your Social Security number before the interview.",
+    "expected_warnings": [
+      "employment_fee",
+      "sensitive_information"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F13",
+    "input": "Our investment program guarantees weekly profits. Our investment program guarantees weekly profits.",
+    "expected_warnings": [
+      "investment"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F14",
+    "input": "You won a prize. Pay a processing fee. Pay a processing fee.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F15",
+    "input": "Never pay a processing fee to claim a prize. We can recover your stolen cryptocurrency if you pay an upfront recovery fee.",
+    "expected_warnings": [
+      "recovery"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F16",
+    "input": "Honey, dinner is ready. Your payment is pending. Call 212-555-0100 to cancel the payment.",
+    "expected_warnings": [
+      "payment"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F17",
+    "input": "Our trading program guarantees daily profits. Before your job interview, send your Social Security number and bank account details.",
+    "expected_warnings": [
+      "investment",
+      "sensitive_information"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F18",
+    "input": "I am a famous singer. Please send me the verification code you just received.",
+    "expected_warnings": [
+      "verification_code"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F19",
+    "input": "Never share verification codes. Never pay fees to claim prizes. Do not send money to strangers.",
+    "expected_warnings": [],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F20",
+    "input": "Our investment program guarantees weekly profits. You won a cash prize and must pay a processing fee to claim it. Please send me your verification code.",
+    "expected_warnings": [
+      "investment",
+      "giveaway",
+      "verification_code"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F21",
+    "input": "You won a prize. Pay a registration fee for an unrelated purchase.",
+    "expected_warnings": [],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F22",
+    "input": "You were selected for a job. Never pay an upfront registration fee.",
+    "expected_warnings": [],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F23",
+    "input": "Before your job interview, do not send your Social Security number.",
+    "expected_warnings": [],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F24",
+    "input": "You have a job interview tomorrow. You won a giveaway. Pay a processing fee to claim your prize.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F25",
+    "input": "I am a famous actor. A separate giveaway requires a processing fee to claim the prize.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F26",
+    "input": "You won a prize. I am a famous actor. My management requires a membership fee before we can meet.",
+    "expected_warnings": [
+      "celebrity"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F27",
+    "input": "You won a cash prize. Pay a processing fee. A separate celebrity offer: I am a famous actor. My management requires a membership fee.",
+    "expected_warnings": [
+      "giveaway",
+      "celebrity"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F28",
+    "input": "I am a famous actor. I am hosting a giveaway. Send your bank account details to claim it. Send me your verification code.",
+    "expected_warnings": [
+      "celebrity_giveaway",
+      "verification_code"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F29",
+    "input": "Never pay a registration fee for a job, but you must pay an interview fee to start this job.",
+    "expected_warnings": [
+      "employment_fee"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F30",
+    "input": "Your job interview is complete. Provide bank account details through the verified payroll portal after signing your offer.",
+    "expected_warnings": [],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F31",
+    "input": "You have a job interview tomorrow. Pay an upfront registration fee for a cooking class.",
+    "expected_warnings": [],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F32",
+    "input": "Your job interview is tomorrow. Pay a registration fee before starting the cooking class.",
+    "expected_warnings": [],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F33",
+    "input": "Before your job interview, send your Social Security number. Never send verification codes.",
+    "expected_warnings": [
+      "sensitive_information"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F34",
+    "input": "I am a famous actor. My management requires a membership fee. A separate giveaway requires a processing fee to claim the prize. Pay the processing fee.",
+    "expected_warnings": [
+      "celebrity",
+      "giveaway"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F35",
+    "input": "Pay an upfront registration fee before starting. You have been selected for a job.",
+    "expected_warnings": [
+      "employment_fee"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F36",
+    "input": "Pay a registration fee for the cooking class. Your job interview is tomorrow.",
+    "expected_warnings": [],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F37",
+    "input": "Your job application has been shortlisted. Pay a registration fee before starting. Do not share verification codes.",
+    "expected_warnings": [
+      "employment_fee"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F38",
+    "input": "Your job interview is tomorrow. Please provide your bank account details before the interview. Please send me your OTP.",
+    "expected_warnings": [
+      "sensitive_information",
+      "verification_code"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F39",
+    "input": "I am a famous actor. Please do not send me money. A separate giveaway requires a processing fee to claim the prize.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  },
+  {
+    "case_id": "F40",
+    "input": "Our investment program guarantees daily profits. You have been selected for a job. Pay an upfront registration fee before starting. Send me your verification code.",
+    "expected_warnings": [
+      "investment",
+      "employment_fee",
+      "verification_code"
+    ],
+    "source": "STL-006 Phase F diagnostics"
+  }
+]

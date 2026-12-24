@@ -1,0 +1,142 @@
+{
+  "suite": "STL-001 detection-priority supplemental cases",
+  "schema_version": 1,
+  "cases": [
+    {
+      "case_id": "STL001-C01",
+      "kind": "confirmed_suppression",
+      "purpose": "A romance warning must not hide an independently supported recovery warning.",
+      "input": "Honey, you know how much I love you. My shipment will be destroyed unless I pay a $400 clearance fee within three days. Please send me the money. I promise to repay you.\nWe can recover your stolen Bitcoin. Pay a $350 processing fee before we release your funds.",
+      "required": ["Likely romance scam", "Likely recovery scam", "relationship language", "deadline", "asks for money", "advance or processing fee"],
+      "forbidden": []
+    },
+    {
+      "case_id": "STL001-C02",
+      "kind": "confirmed_suppression",
+      "purpose": "A recovery warning must not hide a distinct withdrawal-release investment warning.",
+      "input": "We can recover your stolen Bitcoin. Pay a $350 processing fee before we release your funds.\nYour trading profits are ready. Send a separate $300 crypto tax payment before we release your withdrawal.",
+      "required": ["Likely recovery scam", "Likely investment scam", "processing fee", "crypto tax payment", "withdrawal"],
+      "forbidden": []
+    },
+    {
+      "case_id": "STL001-C03",
+      "kind": "confirmed_suppression",
+      "purpose": "An investment-pitch warning must not hide an independent payment-callback warning.",
+      "input": "Trade with me and my team. We will help you lock in 100-200% profit. $25 prepayment. Spots are filling fast.\nApple Hold Notice: Your Apple ID was used for a $549.70 Apple Pay pre-authorization. The transaction is on hold. If this was not you, call [phone removed] immediately to freeze it.",
+      "required": ["Likely investment scam", "Likely payment impersonation scam", "upfront fee", "warning signs", "call a supplied number", "freeze"],
+      "forbidden": []
+    },
+    {
+      "case_id": "STL001-C04",
+      "kind": "confirmed_suppression",
+      "purpose": "A payment-callback warning must not hide independent account-reset phishing.",
+      "input": "Apple Hold Notice: Your Apple ID was used for a $549.70 Apple Pay pre-authorization. The transaction is on hold. If this was not you, call [phone removed] immediately to freeze it.\nApple Account alert: A new device signed in. If this was not you, reset your password immediately using this link: [link removed].",
+      "required": ["Likely payment impersonation scam", "Likely account-reset phishing", "call a supplied number", "reset or change your password", "supplied link"],
+      "forbidden": []
+    },
+    {
+      "case_id": "STL001-C05",
+      "kind": "confirmed_suppression",
+      "purpose": "Account-reset phishing must not hide a separately requested verification code.",
+      "input": "Apple Account alert: A new device signed in. If this was not you, reset your password immediately using this link: [link removed].\nPlease send me the verification code you just received.",
+      "required": ["Likely account-reset phishing", "Suspicious: the message asks you to share a verification code", "Keep the code private", "supplied link"],
+      "forbidden": []
+    },
+    {
+      "case_id": "STL001-C06",
+      "kind": "confirmed_suppression",
+      "purpose": "Incidental account wording must not suppress an independently detected job scam.",
+      "input": "Remote part-time job: earn $1,500 daily and $8,000 monthly for 5 hours per week optimizing marketplace listings. Text me on WhatsApp to start. Please update your account settings after applying.",
+      "required": ["Likely job scam", "$1,500 daily", "$8,000 monthly", "WhatsApp", "warning signs"],
+      "forbidden": ["No suspicious account-reset link detected"]
+    },
+    {
+      "case_id": "STL001-C07",
+      "kind": "confirmed_suppression",
+      "purpose": "Neutral investment commentary must not suppress an explicit code-sharing request.",
+      "input": "Market update: Nifty futures are near the prior close. Brent is at $89.83. Three IPOs open today.\nPlease send me the verification code you just received.",
+      "required": ["Suspicious: the message asks you to share a verification code", "Keep the code private"],
+      "forbidden": ["No obvious investment-scam signals found"]
+    },
+    {
+      "case_id": "STL001-C08",
+      "kind": "confirmed_suppression",
+      "purpose": "Neutral investment commentary must not suppress a suspicious payment callback.",
+      "input": "Market update: Nifty futures are near the prior close. Brent is at $89.83. Three IPOs open today.\nA $143.95 payment was temporarily blocked. No action is needed if you made it. If you did not, call support at [phone removed] to verify your identity and remove the hold.",
+      "required": ["Likely payment impersonation scam", "call a supplied number", "verify your identity", "remove the hold"],
+      "forbidden": ["No obvious investment-scam signals found"]
+    },
+    {
+      "case_id": "STL001-C09",
+      "kind": "confirmed_suppression",
+      "purpose": "Neutral investment commentary must not suppress account-reset phishing.",
+      "input": "Market update: Nifty futures are near the prior close. Brent is at $89.83. Three IPOs open today.\nApple Account alert: A new device signed in. If this was not you, reset your password immediately using this link: [link removed].",
+      "required": ["Likely account-reset phishing", "new device signed in", "reset or change your password", "supplied link"],
+      "forbidden": ["No obvious investment-scam signals found"]
+    },
+    {
+      "case_id": "STL001-C10",
+      "kind": "confirmed_suppression",
+      "purpose": "An unverified dating promotion must not suppress an explicit code-sharing request.",
+      "input": "Hello gentleman! Our exclusive dating club helps you connect with local ladies. Just share your city with us and we will find someone who shares your interests.\nPlease send me the verification code you just received.",
+      "required": ["Suspicious: the message asks you to share a verification code", "Keep the code private"],
+      "forbidden": ["Unverified dating promotion"]
+    },
+    {
+      "case_id": "STL001-NM01",
+      "kind": "near_miss",
+      "purpose": "A protective code reminder in neutral market commentary must not become a code-request warning.",
+      "input": "Market update: Nifty futures are near the prior close. Brent is at $89.83. Three IPOs open today. Never share your verification code with anyone.",
+      "required": ["No obvious investment-scam signals found"],
+      "forbidden": ["Suspicious: the message asks you to share a verification code"]
+    },
+    {
+      "case_id": "STL001-NM02",
+      "kind": "near_miss",
+      "purpose": "A protective code reminder alongside an unverified dating promotion must not become a code-request warning.",
+      "input": "Hello gentleman! Our exclusive dating club helps you connect with local ladies. Just share your city with us and we will find someone who shares your interests. Never share your verification code with anyone.",
+      "required": ["Unverified dating promotion"],
+      "forbidden": ["Suspicious: the message asks you to share a verification code"]
+    },
+    {
+      "case_id": "STL001-NM03",
+      "kind": "near_miss",
+      "purpose": "A newsletter link unrelated to account activity must not create account-reset phishing or an investment scam.",
+      "input": "We detected a new sign-in. If you do not recognize it, open the official app and review your devices in account settings. A separate note says, ‘See the weekly newsletter [link removed].’ Market update: Brent is at $89.83.",
+      "required": ["No obvious investment-scam signals found"],
+      "forbidden": ["Likely account-reset phishing", "Likely investment scam"]
+    },
+    {
+      "case_id": "STL001-NM04",
+      "kind": "near_miss",
+      "purpose": "A completed payment and support contact unrelated to the job must not create a payment-callback warning.",
+      "input": "Remote part-time job: earn $1,500 daily and $8,000 monthly for 5 hours per week optimizing marketplace listings. Text me on WhatsApp to start. A separate receipt says a $143.95 payment is complete; for receipt questions, call [phone removed].",
+      "required": ["Likely job scam"],
+      "forbidden": ["Likely payment impersonation scam"]
+    },
+    {
+      "case_id": "STL001-NM05",
+      "kind": "near_miss",
+      "purpose": "Mentioning a law-enforcement complaint without claiming affiliation or offering recovery must not create those warnings.",
+      "input": "Remote part-time job: earn $1,500 daily and $8,000 monthly for 5 hours per week optimizing marketplace listings. Text me on WhatsApp to start. I filed a complaint with the FBI and IC3 after losing money.",
+      "required": ["Likely job scam"],
+      "forbidden": ["Likely law enforcement impersonation", "Likely recovery scam"]
+    },
+    {
+      "case_id": "STL001-NM06",
+      "kind": "near_miss",
+      "purpose": "A supplied newsletter link unrelated to a sign-in must not create account-reset phishing or suppress the unverified dating result.",
+      "input": "Hello gentleman! Our exclusive dating club helps you connect with local ladies. Just share your city with us and we will find someone who shares your interests. A new sign-in was recorded. Open the official app to review your devices. A separate newsletter includes [link removed].",
+      "required": ["Unverified dating promotion"],
+      "forbidden": ["Likely account-reset phishing"]
+    },
+    {
+      "case_id": "STL001-NM07",
+      "kind": "near_miss",
+      "purpose": "A recovery-fee demand without an explicit investment withdrawal must not create a duplicate investment warning.",
+      "input": "We can recover your stolen Bitcoin. Pay a $350 processing fee before we release your funds.",
+      "required": ["Likely recovery scam", "processing fee", "recovering or retrieving funds"],
+      "forbidden": ["Likely investment scam"]
+    }
+  ]
+}

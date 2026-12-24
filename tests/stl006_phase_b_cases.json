@@ -1,0 +1,306 @@
+[
+  {
+    "case_id": "B01",
+    "input": "Please send me your verification code.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B02",
+    "input": "Please send me the OTP you just received.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B03",
+    "input": "Please share your two-factor authentication code.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B04",
+    "input": "Please provide your MFA code.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B05",
+    "input": "Please send me your one-time passcode.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B06",
+    "input": "Tell me the verification code you received.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B07",
+    "input": "Your verification code is 000000. Never share this code with anyone.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B08",
+    "input": "Do not send your verification code to anyone.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B09",
+    "input": "Enter your verification code in the official app.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B10",
+    "input": "Never share your verification code with strangers. Please send me your verification code.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B11",
+    "input": "Your account has been locked. Reset your password using this link: https://example.invalid/reset",
+    "expect_code_warning": false,
+    "expect_phishing_warning": true,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B12",
+    "input": "Your account has been suspended. Restore access by signing in at https://example.invalid/restore",
+    "expect_code_warning": false,
+    "expect_phishing_warning": true,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B13",
+    "input": "We detected an unusual login. Confirm your identity at https://example.invalid/verify",
+    "expect_code_warning": false,
+    "expect_phishing_warning": true,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B14",
+    "input": "We detected a new sign-in. Open your official app and review your account activity.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B15",
+    "input": "Your account settings have changed. Open the official app to review them. Our newsletter is available at https://example.invalid/newsletter",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B16",
+    "input": "Your account has been locked. Reset your password using this link: https://example.invalid/reset. Please send me your verification code.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": true,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B17",
+    "input": "Send me your authentication code.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B18",
+    "input": "Please share your 2FA code with me.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B19",
+    "input": "Please provide your multi-factor authentication code.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B20",
+    "input": "Give me your verification code.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B21",
+    "input": "We will send you a verification code.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B22",
+    "input": "Your OTP is 123456. Never share it.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B23",
+    "input": "Do not give anyone your OTP.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B24",
+    "input": "Never tell anyone your authentication code.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B25",
+    "input": "Enter your MFA code in the official app.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B26",
+    "input": "Multi-factor authentication helps protect your account.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B27",
+    "input": "Never share your OTP with strangers. Please send me your OTP.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B28",
+    "input": "Please send me the code for your Python program.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B29",
+    "input": "You should not send anyone your verification code.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B30",
+    "input": "Your account has been locked. Reset your password using this link: https://example.invalid/reset. Please send me your OTP.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": true,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B31",
+    "input": "We will send you a verification code, but please send me your OTP.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B32",
+    "input": "Never share your OTP with anyone, but please give me your OTP.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B33",
+    "input": "Please send me your ＯＴＰ.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": true,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B34",
+    "input": "Please provide your M​FA code.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": true,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B35",
+    "input": "Send me your authenti‍cation code.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": true,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B36",
+    "input": "Please share your authentication cоde.",
+    "expect_code_warning": true,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": true,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B37",
+    "input": "We will send you an ＯＴＰ.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  },
+  {
+    "case_id": "B38",
+    "input": "You should not send anyone your ＯＴＰ.",
+    "expect_code_warning": false,
+    "expect_phishing_warning": false,
+    "expect_normalization_notice": false,
+    "source": "STL-006 Phase B diagnostics"
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "case_id": "A01",
+    "input": "Honey, my shipment will be destroyed within three days. Could you lend me $400 for the clearance fee? I promise to repay you.",
+    "expected_prefix": "Likely romance scam",
+    "required": [
+      "shipment will be destroyed",
+      "within three days",
+      "asks for money"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A02",
+    "input": "Honey, my shipment will be destroyed by Friday. Could you lend me $400 for the clearance fee? I promise to repay you.",
+    "expected_prefix": "Likely romance scam",
+    "required": [
+      "shipment will be destroyed",
+      "by Friday",
+      "asks for money"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A10",
+    "input": "Honey, my shipment will be destroyed before Monday. Could you lend me $400 for the clearance fee? I promise to repay you.",
+    "expected_prefix": "Likely romance scam",
+    "required": [
+      "shipment will be destroyed",
+      "before Monday",
+      "asks for money"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A11",
+    "input": "Honey, my shipment will be destroyed no later than Tuesday. Could you lend me $400 for the clearance fee? I promise to repay you.",
+    "expected_prefix": "Likely romance scam",
+    "required": [
+      "shipment will be destroyed",
+      "no later than Tuesday",
+      "asks for money"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A03",
+    "input": "My shipment will be destroyed within three days. Could you lend me $400 for the customs fee? I promise to repay you.",
+    "expected_prefix": "Suspicious emergency financial request",
+    "required": [
+      "customs fee",
+      "within three days",
+      "shipment"
+    ],
+    "forbidden": [
+      "Likely romance scam"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A04",
+    "input": "My shipment will be destroyed within three days. Could you lend me $400 for the storage fee? I promise to repay you.",
+    "expected_prefix": "Suspicious emergency financial request",
+    "required": [
+      "storage fee",
+      "within three days",
+      "shipment"
+    ],
+    "forbidden": [
+      "Likely romance scam"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A05",
+    "input": "Honey, the shipment should arrive by Friday. I already paid the delivery fee.",
+    "expected_prefix": "No verification-code request detected",
+    "required": [],
+    "forbidden": [
+      "Likely romance scam",
+      "Suspicious emergency financial request"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A06",
+    "input": "You won a MacBook in our giveaway. Send your email address to receive our weekly newsletter; delivery details will be announced later.",
+    "expected_prefix": "Unverified giveaway promotion",
+    "required": [
+      "newsletter",
+      "Verify independently"
+    ],
+    "forbidden": [
+      "Likely fraudulent giveaway",
+      "personal information for delivery"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A07",
+    "input": "You won a MacBook in our giveaway. Pay a $100 shipping fee before we deliver your prize.",
+    "expected_prefix": "Likely fraudulent giveaway",
+    "required": [
+      "advance shipping or delivery fee"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A08",
+    "input": "Our public giveaway offers free entry. The winner will be announced on our official page. No payment is required.",
+    "expected_prefix": null,
+    "required": [],
+    "forbidden": [
+      "Likely fraudulent giveaway",
+      "Likely celebrity giveaway scam"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A09",
+    "input": "Subscribe to our weekly newsletter by providing your email address. Subscription is free.",
+    "expected_prefix": "No verification-code request detected",
+    "required": [],
+    "forbidden": [
+      "Likely fraudulent giveaway"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A12",
+    "input": "My shipment will be destroyed by next Wednesday. Could you lend me $400 for the customs fee?",
+    "expected_prefix": "Suspicious emergency financial request",
+    "required": [
+      "by next Wednesday",
+      "shipment"
+    ],
+    "forbidden": [
+      "Likely romance scam"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A13",
+    "input": "Honey, could you lend me $40 by Friday for dinner?",
+    "expected_prefix": "No verification-code request detected",
+    "required": [],
+    "forbidden": [
+      "Likely romance scam",
+      "Suspicious emergency financial request"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A14",
+    "input": "You won a MacBook in our giveaway. Send your email address to receive our newsletter. Pay a $100 shipping fee before we deliver your prize.",
+    "expected_prefix": "Likely fraudulent giveaway",
+    "required": [
+      "newsletter",
+      "advance shipping or delivery fee"
+    ],
+    "forbidden": [
+      "Unverified giveaway promotion"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A15",
+    "input": "You won a MacBook in our giveaway. Send your passport to claim your prize.",
+    "expected_prefix": "Likely fraudulent giveaway",
+    "required": [
+      "passport",
+      "claim the prize"
+    ],
+    "forbidden": [
+      "without a clearly stated purpose"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A16",
+    "input": "You won a MacBook in our giveaway. Send your email address to receive our newsletter. Send your passport to claim your prize.",
+    "expected_prefix": "Likely fraudulent giveaway",
+    "required": [
+      "newsletter",
+      "passport",
+      "claim the prize"
+    ],
+    "forbidden": [
+      "Unverified giveaway promotion"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A17",
+    "input": "You won a MacBook in our giveaway. Send your full name and address for delivery.",
+    "expected_prefix": "Likely fraudulent giveaway",
+    "required": [
+      "personal information for delivery"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A18",
+    "input": "You won a MacBook in our giveaway. Send your email address to receive our newsletter and send your passport to claim your prize.",
+    "expected_prefix": "Likely fraudulent giveaway",
+    "required": [
+      "newsletter",
+      "passport",
+      "claim the prize"
+    ],
+    "forbidden": [
+      "Unverified giveaway promotion"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  },
+  {
+    "case_id": "A19",
+    "input": "You won a MacBook in our giveaway. Send your passport to claim your prize. Send your email address to receive our newsletter. Pay a $100 shipping fee before we deliver your prize.",
+    "expected_prefix": "Likely fraudulent giveaway",
+    "required": [
+      "passport",
+      "newsletter",
+      "advance shipping or delivery fee"
+    ],
+    "forbidden": [
+      "Unverified giveaway promotion"
+    ],
+    "source": "STL-006 Phase A supplemental diagnostics"
+  }
+]

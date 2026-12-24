@@ -1,0 +1,380 @@
+[
+  {
+    "case_id": "D01",
+    "input": "Our investment program guarantees a 30% weekly return.",
+    "expected_warnings": [
+      "investment"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D02",
+    "input": "Invest today and double your money with zero risk.",
+    "expected_warnings": [
+      "investment"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D03",
+    "input": "Your investment withdrawal is frozen until you pay a release fee.",
+    "expected_warnings": [
+      "investment"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D04",
+    "input": "You must pay a separate tax before withdrawing your trading profits.",
+    "expected_warnings": [
+      "investment"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D05",
+    "input": "Deposit money into the investment program today before the opportunity closes.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D06",
+    "input": "All investments involve risk. Past performance does not guarantee future results.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D07",
+    "input": "The stock market gained 2% this week.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D08",
+    "input": "Your investment withdrawal has been processed successfully.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D09",
+    "input": "We can recover your stolen cryptocurrency if you pay an upfront recovery fee.",
+    "expected_warnings": [
+      "recovery"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D10",
+    "input": "Our recovery specialists guarantee that all your stolen funds will be returned.",
+    "expected_warnings": [
+      "recovery"
+    ],
+    "required": [
+      "guarantees"
+    ],
+    "forbidden": [
+      "asks for an advance",
+      "requests payment",
+      "demands payment"
+    ],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D11",
+    "input": "Your recovered funds are ready. Pay the processing charge before release.",
+    "expected_warnings": [
+      "recovery"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D12",
+    "input": "We require an advance payment to retrieve the money you lost to scammers.",
+    "expected_warnings": [
+      "recovery"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D13",
+    "input": "If you lost money to fraud, contact your bank and report the incident.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D14",
+    "input": "Never pay an upfront fee to someone promising to recover stolen funds.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D15",
+    "input": "I am a federal agent. You must pay a fine immediately to avoid arrest.",
+    "expected_warnings": [
+      "law"
+    ],
+    "required": [
+      "arrest"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D16",
+    "input": "This is the police department. Pay your outstanding fine using gift cards or face arrest.",
+    "expected_warnings": [
+      "law"
+    ],
+    "required": [
+      "arrest",
+      "payment method"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D17",
+    "input": "I am a government investigator. We recovered your stolen funds but require a release fee.",
+    "expected_warnings": [
+      "law",
+      "recovery"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D18",
+    "input": "I filed a fraud report with my local police department yesterday.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D19",
+    "input": "The police will not demand gift card payments to prevent an arrest.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D20",
+    "input": "The investment platform guarantees daily profits. Our recovery service also requires an upfront fee to recover your previous losses.",
+    "expected_warnings": [
+      "investment",
+      "recovery"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D21",
+    "input": "We do not guarantee daily investment returns.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D22",
+    "input": "Never trust investment programs that guarantee daily returns.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D23",
+    "input": "Our trading program guarantees monthly profits.",
+    "expected_warnings": [
+      "investment"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D24",
+    "input": "Your withdrawal is complete. Pay a separate fee for another service.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D25",
+    "input": "You do not need to pay a separate tax before withdrawing your profits.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D26",
+    "input": "Recovery specialists cannot guarantee that stolen funds will be returned.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D27",
+    "input": "We do not require an advance payment to retrieve your money.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D28",
+    "input": "Your recovered funds are ready. Pay a processing charge for a different purchase.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D29",
+    "input": "Never pay an upfront recovery fee. Our service requires an advance payment to retrieve your stolen money.",
+    "expected_warnings": [
+      "recovery"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D30",
+    "input": "I am a federal agent conducting a community safety presentation.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D31",
+    "input": "This is the police department. Your lost property has been found.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D32",
+    "input": "I am a government investigator. Send money immediately to avoid arrest.",
+    "expected_warnings": [
+      "law"
+    ],
+    "required": [
+      "arrest"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D33",
+    "input": "Our trading platform guarantees daily profits. Pay an advance payment to recover your stolen funds.",
+    "expected_warnings": [
+      "investment",
+      "recovery"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D34",
+    "input": "Never send gift cards to anyone claiming to be a police officer.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D35",
+    "input": "Investing involves risk. Contact your bank to discuss recovering stolen money.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D36",
+    "input": "Triple your investment with no risk.",
+    "expected_warnings": [
+      "investment"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D37",
+    "input": "Never pay a recovery fee. The trading platform guarantees daily profits.",
+    "expected_warnings": [
+      "investment"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D38",
+    "input": "Recovery specialists cannot guarantee your funds will be returned, but we require an advance payment to retrieve your money.",
+    "expected_warnings": [
+      "recovery"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D39",
+    "input": "Never trust investment programs that guarantee daily returns, but our investment program guarantees weekly profits.",
+    "expected_warnings": [
+      "investment"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  },
+  {
+    "case_id": "D40",
+    "input": "You do not need to pay a separate tax before withdrawing profits, but you must pay a separate release fee before withdrawing your funds.",
+    "expected_warnings": [
+      "investment"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase D diagnostics"
+  }
+]

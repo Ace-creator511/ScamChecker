@@ -1,0 +1,415 @@
+[
+  {
+    "case_id": "E01",
+    "input": "I am a famous actor. My management requires a membership fee before we can meet.",
+    "expected_warnings": [
+      "celebrity"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E02",
+    "input": "I represent a famous musician. You must purchase a fan membership to speak privately with them.",
+    "expected_warnings": [
+      "celebrity"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E03",
+    "input": "I am a famous singer. My bank account is temporarily frozen. Please send me money.",
+    "expected_warnings": [
+      "celebrity"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E04",
+    "input": "Hello, I am a famous actor. Thank you for supporting my work.",
+    "expected_warnings": [
+      "unverified_identity"
+    ],
+    "required": [],
+    "forbidden": [
+      "Likely celebrity impersonation scam:"
+    ],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E05",
+    "input": "My favorite actor is appearing in a new movie next month.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E06",
+    "input": "Congratulations! You won a cash prize. Pay an upfront processing fee to receive it.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E07",
+    "input": "You have won a prize. Send a separate tax payment before we release your winnings.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E08",
+    "input": "You won our giveaway. Purchase a gift card to activate your prize.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E09",
+    "input": "Congratulations on winning our giveaway. Send your Social Security number and bank account details to claim the prize.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "required": [
+      "information"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E10",
+    "input": "Never pay a processing fee to claim a giveaway prize.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E11",
+    "input": "Enter our free giveaway. No purchase or payment is required.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E12",
+    "input": "The giveaway winner can collect the prize at our customer service desk.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E13",
+    "input": "My love, I need you to send me money for an emergency medical bill.",
+    "expected_warnings": [
+      "financial_risk"
+    ],
+    "required": [
+      "does not establish",
+      "verify"
+    ],
+    "forbidden": [
+      "Likely romance scam:"
+    ],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E14",
+    "input": "Darling, please transfer money so I can purchase a plane ticket to visit you.",
+    "expected_warnings": [
+      "financial_risk"
+    ],
+    "required": [
+      "does not establish",
+      "verify"
+    ],
+    "forbidden": [
+      "Likely romance scam:"
+    ],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E15",
+    "input": "Sweetheart, my bank account is frozen. Please send me funds until it is unlocked.",
+    "expected_warnings": [
+      "financial_risk"
+    ],
+    "required": [
+      "does not establish",
+      "verify"
+    ],
+    "forbidden": [
+      "Likely romance scam:"
+    ],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E16",
+    "input": "I love you. Please buy gift cards and send me the codes.",
+    "expected_warnings": [
+      "romance"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E17",
+    "input": "Good morning sweetheart. I hope you have a wonderful day.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E18",
+    "input": "Honey, please remember to pay our electricity bill through our usual account.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E19",
+    "input": "Never send money to someone claiming to love you if you have not verified their identity.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E20",
+    "input": "My love, please send me money for my emergency. Our investment program also guarantees weekly profits.",
+    "expected_warnings": [
+      "financial_risk",
+      "investment"
+    ],
+    "required": [
+      "does not establish",
+      "verify"
+    ],
+    "forbidden": [
+      "Likely romance scam:"
+    ],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E21",
+    "input": "I love you. Please do not buy gift cards or send me their codes.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E22",
+    "input": "I love you. Buy a gift card for our friend's birthday.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E23",
+    "input": "Sweetheart, please buy gift cards. Send me the codes afterward.",
+    "expected_warnings": [
+      "romance"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E24",
+    "input": "My love, please send me money for groceries.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E25",
+    "input": "Sweetheart, my account is frozen. Please do not send me funds.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E26",
+    "input": "My love, I have an emergency medical bill. Please transfer money for an unrelated purchase.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E27",
+    "input": "Never send money to strangers. My love, please send me funds for a medical emergency.",
+    "expected_warnings": [
+      "financial_risk"
+    ],
+    "required": [
+      "does not establish",
+      "verify"
+    ],
+    "forbidden": [
+      "Likely romance scam:"
+    ],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E28",
+    "input": "My love, never send me money for travel, but please transfer funds for an emergency medical bill.",
+    "expected_warnings": [
+      "financial_risk"
+    ],
+    "required": [
+      "does not establish",
+      "verify"
+    ],
+    "forbidden": [
+      "Likely romance scam:"
+    ],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E29",
+    "input": "I am not a famous actor. Please send me money.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E30",
+    "input": "A famous singer is visiting town. Please purchase a fan membership.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E31",
+    "input": "I am a famous actor. Please do not send me money.",
+    "expected_warnings": [
+      "unverified_identity"
+    ],
+    "required": [],
+    "forbidden": [
+      "Likely celebrity impersonation scam:"
+    ],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E32",
+    "input": "I am a famous actor. Pay a membership fee for an unrelated matter.",
+    "expected_warnings": [
+      "unverified_identity"
+    ],
+    "required": [],
+    "forbidden": [
+      "Likely celebrity impersonation scam:"
+    ],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E33",
+    "input": "I am a famous musician. Please send money for another service.",
+    "expected_warnings": [
+      "unverified_identity"
+    ],
+    "required": [],
+    "forbidden": [
+      "Likely celebrity impersonation scam:"
+    ],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E34",
+    "input": "You won a cash prize. You do not need to pay a processing fee.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E35",
+    "input": "Never pay a fee to claim a prize, but send your Social Security number to claim this prize.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "required": [
+      "information"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E36",
+    "input": "You won our giveaway. Pay a processing fee for a different purchase.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E37",
+    "input": "You won our giveaway. Please enter your email for our newsletter.",
+    "expected_warnings": [],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E38",
+    "input": "You won a cash prize. Provide your account password to claim the prize.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "required": [
+      "information"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E39",
+    "input": "You won a prize. Purchase a gift card. Send the code.",
+    "expected_warnings": [
+      "giveaway"
+    ],
+    "required": [],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  },
+  {
+    "case_id": "E40",
+    "input": "I am a famous actor. I am hosting a giveaway. Send your bank account details to claim it.",
+    "expected_warnings": [
+      "celebrity_giveaway"
+    ],
+    "required": [
+      "information"
+    ],
+    "forbidden": [],
+    "source": "STL-006 Phase E diagnostics"
+  }
+]
