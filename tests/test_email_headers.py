@@ -49,3 +49,48 @@ class EmailHeaderTests(unittest.TestCase):
             "From: Sender <a@Example.org>\nReply-To:\n\tTeam <team@example.org>"
         )
         self.assertIn("different mailbox on the same domain", result)
+
+    def test_matching_return_path_reports_the_bounce_domain(self):
+        result = check_email_headers(
+            "From: Example Store <orders@store.example>\n"
+            "Return-Path: <bounces@STORE.EXAMPLE>"
+        )
+        self.assertIn("Return-Path bounce domain: store.example", result)
+        self.assertNotIn("Return-Path uses a different domain", result)
+        self.assertNotIn("bounces@", result)
+
+    def test_legitimate_mailing_service_can_handle_bounces(self):
+        result = check_email_headers(
+            "From: Example Newsletter <updates@newsletter.example>\n"
+            "Return-Path: <bounces@mailer.example>"
+        )
+        self.assertIn("Return-Path bounce domain: mailer.example", result)
+        self.assertIn("A legitimate mailing service can handle bounces", result)
+        self.assertIn("replies normally go to the From address", result)
+
+    def test_distinct_reply_and_bounce_domains_are_reported_separately(self):
+        result = check_email_headers(
+            "From: Example Bank <alerts@bank.example>\n"
+            "Reply-To: <reply@bank-support.example>\n"
+            "Return-Path: <bounces@bulk-mail.example>"
+        )
+        self.assertIn("Reply-To address domain: bank-support.example", result)
+        self.assertIn("Return-Path bounce domain: bulk-mail.example", result)
+        self.assertIn("Return-Path uses a different domain from From", result)
+        self.assertIn("do not verify the sender", result)
+
+    def test_empty_return_path_has_no_bounce_domain(self):
+        result = check_email_headers("From: Notice <notice@example.org>\nReturn-Path: <>")
+        self.assertIn("Empty bounce address", result)
+        self.assertNotIn("Return-Path bounce domain:", result)
+
+    def test_duplicate_or_invalid_return_path_is_ambiguous(self):
+        for fields in (
+            "Return-Path: <bounces@example.org>\nReturn-Path: <other@example.org>",
+            "Return-Path: <not-an-address>",
+            "Return-Path: <a@example.org>, <b@example.org>",
+        ):
+            with self.subTest(fields=fields):
+                result = check_email_headers("From: Notice <notice@example.org>\n" + fields)
+                self.assertIn("Could not identify a single valid bounce address", result)
+                self.assertNotIn("Return-Path bounce domain:", result)
