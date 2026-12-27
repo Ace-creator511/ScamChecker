@@ -30,12 +30,14 @@ From this folder, run:
 python3 -m unittest discover -s tests -v
 ```
 
-This email-header preview has 637 tests. Keep `testcases/` alongside `tests/` and `scam_checker.py`. The suite compares 13 original fixtures in `testcases/` with their catalogue entries. See [the test README](tests/README.md) for details about the original 54-case catalogue.
+This email-header preview has 642 tests. Keep `testcases/` alongside `tests/` and `scam_checker.py`. The suite compares 13 original fixtures in `testcases/` with their catalogue entries. See [the test README](tests/README.md) for details about the original 54-case catalogue.
 
 ## Check email headers
 
 Run `python3 scam_checker.py --email-headers`, paste the original message
 headers, then press Control–D. This mode compares the addresses declared in
 `From` and `Reply-To`. It reports domains without repeating full addresses.
-A different reply domain can be legitimate. The checker does not verify
+It also checks the bounce domain listed in `Return-Path`, separately from the
+reply destination. Mailing services can use another domain for either role. A
+blank bounce address (`<>`) lists no domain. The checker does not verify
 authentication results or decide whether the email is safe.

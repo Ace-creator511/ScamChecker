@@ -3333,6 +3333,30 @@ def check_message(message):
     )
 
 
+def _describe_return_path(headers, sender):
+    fields = headers.get_all("Return-Path", [])
+    if not fields:
+        return "Return-Path: Not present."
+    if len(fields) == 1:
+        value = str(fields[0]).strip()
+        if value == "<>":
+            return "Return-Path: Empty bounce address. No bounce domain is listed."
+        if value.startswith("<") and value.endswith(">"):
+            mailbox = headers.policy.header_factory("From", value)
+            if not mailbox.defects and len(mailbox.addresses) == 1:
+                address = mailbox.addresses[0]
+                if address.username and address.domain:
+                    domain = address.domain.lower()
+                    result = f"Return-Path bounce domain: {domain}"
+                    if sender and domain.casefold() != sender.domain.casefold():
+                        result += (
+                            "\nReturn-Path uses a different domain from From. "
+                            "A legitimate mailing service can handle bounces on another domain."
+                        )
+                    return result
+    return "Return-Path: Could not identify a single valid bounce address."
+
+
 def check_email_headers(message):
     """Compare addresses declared in a pasted header block."""
     from email import policy
@@ -3380,6 +3404,8 @@ def check_email_headers(message):
             result.append("With no Reply-To header, replies normally go to the From address.")
         else:
             result.append("There is insufficient address information to compare the reply destination.")
+
+        result.append(_describe_return_path(headers, addresses.get("From")))
 
     result.append(
         "Display names are sender-supplied. Pasted headers do not verify the sender, "
