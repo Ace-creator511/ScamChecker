@@ -3333,6 +3333,61 @@ def check_message(message):
     )
 
 
+def check_email_headers(message):
+    """Compare addresses declared in a pasted header block."""
+    from email import policy
+    from email.parser import HeaderParser
+
+    headers = HeaderParser(policy=policy.default).parsestr(message)
+    result = ["Email header check"]
+    if headers.defects:
+        result.append("The header block is incomplete or malformed. Copy the original headers and retry.")
+    else:
+        addresses = {}
+        for name in ("From", "Reply-To"):
+            fields = headers.get_all(name, [])
+            if not fields:
+                result.append(f"{name}: Not present.")
+                continue
+
+            field = fields[0]
+            if len(fields) != 1 or field.defects or len(field.addresses) != 1:
+                result.append(f"{name}: Could not identify a single valid address.")
+                continue
+
+            address = field.addresses[0]
+            if not address.username or not address.domain:
+                result.append(f"{name}: Could not identify a single valid address.")
+                continue
+
+            addresses[name] = address
+            result.append(f"{name} address domain: {address.domain.lower()}")
+
+        if "From" in addresses and "Reply-To" in addresses:
+            sender = addresses["From"]
+            reply = addresses["Reply-To"]
+            if sender.domain.casefold() != reply.domain.casefold():
+                result.append(
+                    "Reply-To uses a different domain from From. A reply would be directed "
+                    "to the Reply-To address. Mailing services can do this legitimately. "
+                    "If you did not expect the destination, verify it through a channel you already trust."
+                )
+            elif sender.username != reply.username:
+                result.append("Reply-To lists a different mailbox on the same domain.")
+            else:
+                result.append("From and Reply-To list the same mailbox.")
+        elif "From" in addresses and "Reply-To" not in headers:
+            result.append("With no Reply-To header, replies normally go to the From address.")
+        else:
+            result.append("There is insufficient address information to compare the reply destination.")
+
+    result.append(
+        "Display names are sender-supplied. Pasted headers do not verify the sender, "
+        "email authentication, or whether the message is safe."
+    )
+    return _stl008_sanitize_output("\n".join(result))
+
+
 def main():
     print("Paste the message, then press Control+D on a blank line.", file=sys.stderr)
     message = sys.stdin.read(MAX_INPUT_CHARS + 1)
@@ -3343,7 +3398,8 @@ def main():
     if not _has_visible_content(message):
         print("No message entered.", file=sys.stderr)
         return 1
-    print(check_message(message))
+    checker = check_email_headers if "--email-headers" in sys.argv[1:] else check_message
+    print(checker(message))
     return 0
 
 
